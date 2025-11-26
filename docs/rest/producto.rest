@@ -1,0 +1,15 @@
+GET  http://localhost:3000/producto
+
+####
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{
+    "nombre": "teclado",
+    "precios": "120",
+    "stock": 50,
+    "categoriaId":1
+}
+
+###
+GET http://localhost:3000/producto/back?page=1
